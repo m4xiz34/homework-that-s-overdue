@@ -1,0 +1,56 @@
+q = input("Enter your statement here (only 1 letter of the alphabet, or it won't work):   ")
+
+if q == "a":
+    print("This is an alphabet.")
+elif q == "b":
+    print("This is an alphabet.")
+elif q == "c":
+    print("This is an alphabet.")
+elif q == "d":
+    print("This is an alphabet.")
+elif q == "e":
+    print("This is an alphabet.")
+elif q == "f":
+    print("This is an alphabet.")
+elif q == "g":
+    print("This is an alphabet.")
+elif q == "h":
+    print("This is an alphabet.")
+elif q == "i":
+    print("This is an alphabet.")
+elif q == "j":
+    print("This is an alphabet.")
+elif q == "k":
+    print("This is an alphabet.")
+elif q == "l":
+    print("This is an alphabet.")
+elif q == "m":
+    print("This is an alphabet.")
+elif q == "n":
+    print("This is an alphabet.")
+elif q == "o":
+    print("This is an alphabet.")
+elif q == "p":
+    print("This is an alphabet.")
+elif q == "q":
+    print("This is an alphabet.")
+elif q == "r":
+    print("This is an alphabet.")
+elif q == "s":
+    print("This is an alphabet.")
+elif q == "t":
+    print("This is an alphabet.")
+elif q == "u":
+    print("This is an alphabet.")
+elif q == "v":
+    print("This is an alphabet.")
+elif q == "w":
+    print("This is an alphabet.")
+elif q == "x":
+    print("This is an alphabet.")
+elif q == "y":
+    print("This is an alphabet.")
+elif q == "z":
+    print("This is an alphabet.")
+else:
+    print("This is a different character. (number or symbol)")
